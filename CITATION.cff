@@ -33,5 +33,8 @@ preferred-citation:
       given-names: Qi
   title: "Expert Preference Genes for Optimization-Model Specification in Engineering Decision Support: Versioned Executable Review Rules for Language-Model Formulation of Mixed-Integer Programs"
   journal: "Engineering Applications of Artificial Intelligence"
-  year: 2026
-  status: in-press
+  year: 2027
+  volume: 189
+  start: 116810
+  doi: 10.1016/j.engappai.2026.116810
+  url: "https://doi.org/10.1016/j.engappai.2026.116810"

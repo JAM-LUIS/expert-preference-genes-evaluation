@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Article: Engineering Applications of Artificial Intelligence, 2026, in press" src="https://img.shields.io/badge/article-EAAI%202026%20(in%20press)-2a78d6">
+  <a href="https://doi.org/10.1016/j.engappai.2026.116810"><img alt="Article: Engineering Applications of Artificial Intelligence 189 (2027) 116810, open access" src="https://img.shields.io/badge/article-EAAI%20189%20(2027)%20116810-2a78d6"></a>
   <a href="https://doi.org/10.17605/OSF.IO/CYFSP"><img alt="DOI 10.17605/OSF.IO/CYFSP" src="https://img.shields.io/badge/DOI-10.17605%2FOSF.IO%2FCYFSP-2a78d6"></a>
   <img alt="Seven time-stamped registrations on OSF" src="https://img.shields.io/badge/OSF%20registrations-7%20records-4a4945">
   <img alt="Code licence: MIT" src="https://img.shields.io/badge/code-MIT-4a4945">
@@ -17,7 +17,7 @@
 
 Code, data and every raw output of the article
 
-> Yuxin Zhang and Qi Deng. Expert Preference Genes for Optimization-Model Specification in Engineering Decision Support: Versioned Executable Review Rules for Language-Model Formulation of Mixed-Integer Programs. *Engineering Applications of Artificial Intelligence*, 2026, in press.
+> Yuxin Zhang and Qi Deng. Expert Preference Genes for Optimization-Model Specification in Engineering Decision Support: Versioned Executable Review Rules for Language-Model Formulation of Mixed-Integer Programs. *Engineering Applications of Artificial Intelligence* 189 (2027) 116810. Open access: [doi:10.1016/j.engappai.2026.116810](https://doi.org/10.1016/j.engappai.2026.116810).
 
 The title has twenty words. The idea has eight: read the model before you believe the number.
 
@@ -200,8 +200,10 @@ Section 9 of the article has the full list.
   author  = {Zhang, Yuxin and Deng, Qi},
   title   = {Expert Preference Genes for Optimization-Model Specification in Engineering Decision Support: Versioned Executable Review Rules for Language-Model Formulation of Mixed-Integer Programs},
   journal = {Engineering Applications of Artificial Intelligence},
-  year    = {2026},
-  note    = {In press}
+  volume  = {189},
+  pages   = {116810},
+  year    = {2027},
+  doi     = {10.1016/j.engappai.2026.116810}
 }
 ```
 
